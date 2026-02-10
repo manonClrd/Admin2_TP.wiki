@@ -1,0 +1,85 @@
+Noms des auteurs :  manon clard
+Date de réalisation : 10-02-2026
+
+
+## 1. Premier container
+
+### 1.1. Hello World 
+
+Pouvez-vous expliquer avec vos mots ce qui s'est passé suite à l'exécution de cette commande?
+-->  on va rechercher l'image en local mais on ne la trouve pas. On télécharge une nouvelle image pour hello-world et docker nous dit "Hello". Ca nous indique ensuite que docker fonctionne bien.
+
+### 1.2.  Observer un container
+
+
+Retrouvez les informations suivantes sur le container lancé précédemment : 
+1. Quel est son identifiant ? 
+--> f278957b87c5
+2. Quel est son nom ? 
+--> crazy_mcclintock
+3. Quel est son état ? 
+--> Exited (0) 29 seconds ago
+4. Quel est le nom de son image?  Avez-vous vu au point 1.1. d''où cette image provenait?  
+--> hello-world, library/hello-world
+5. Quelle commande le container a-t-il exécuté? 
+--> "/hello"
+6. Si vous avez installer Docker Desktop, pouvez-vous retrouver ces mêmes informations dans l'interface graphique? 
+
+### 1.3. Les images 
+
+1. Quelles informations voyez-vous?  Quel est le lien avec ce que vous avez observé auparavant? 
+--> on voit le nom du répertoire, le tag, l'identifiant de l'image, la date de création et la taille. On retrouve l'identifiant de l'image.
+2. Comparez l'output de cette commande avec la vue correspondante de l'interface graphique.  
+3. Essayez de trouver la commande qui vous permettra de supprimer cette image.  C'est une bonne idée de ne pas conserver les images non utilisées sur votre système de fichiers : même avec la mutualisation de couches, elles prennent de l'espace sur le disque! 
+--> "docker container rm <ID container>"
+--> "docker rmi <ID image>"
+
+## 2. Utiliser un container
+
+### 2.1. Interagir avec un container
+
+1. A quoi servent les options ```i``` et ```t```dans la commande ci-dessus? 
+--> i: interactive 
+--> t: terminal
+2. Chaque container Docker est destiné à exécuter une commande unique.  Quelle est-elle dans ce cas-ci? 
+3. Dans le container, quels sont les processus présents?  Et leurs PIDs? 
+4. Avec quel utilisateur êtes-vous loggé? 
+5. Votre container a-t'il accès à Internet?  Qui est son résolveur? 
+
+### 2.2. Inspecter un container
+
+
+1. Chaque container dispose d'une interface réseau.  Quelle est l'adresse **IP** de l'interface de votre container? 
+2.  Votre container a-t'il des **ports** ouverts?  
+
+
+### 2.3. Faire tourner un service dans un container
+
+
+
+- Qu'avez-vous observé au niveau des "ports" ?  Expliquez et illustrez votre réponse avec des screenshots. 
+
+
+## 3. Construire des images
+
+### 3.1. Figer un container 
+
+
+### 3.2. Créer une image sur base d'un Dockerfile
+
+<img width="798" height="608" alt="image" src="https://github.com/user-attachments/assets/cccb0052-db72-46d1-9ab3-af872b34dada" />
+
+--> si on change le html il faut recréer une l'image et relancer le docker.
+
+## Exercices récapitulatifs
+
+Documentez ici la réalisation des exercices, via des explications et des snapshots. 
+### 4.1. Démarrer un serveur Web Apache
+
+
+### 4.2. Lancer un résolveur Bind dans un container Docker
+
+1. Quelle configuration avez-vous effectuée au niveau des ports ? 
+2. Qu'avez-vous observé dans la trace Wireshark qui prouve que la configuration est correcte?  Illustrez avec un screenshot de la capture. 
+
+### 4.3. Container avec script Python
