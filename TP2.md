@@ -15,3 +15,5 @@
 
 --> docker run --net=my-net --name=web2 nginx-tp1   (pour connecter a un reseau)
 
+--> docker-compose.yaml (pour tout faire dans unichier) puis config dedans
+--> si pas telecharge "sudo apt install docker-compose"
