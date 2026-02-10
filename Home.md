@@ -71,6 +71,8 @@ Retrouvez les informations suivantes sur le container lancé précédemment :
 
 --> si on change le html il faut recréer une l'image et relancer le docker.
 
+--> le "-y" répond oui automatiquement aux questions
+
 ## Exercices récapitulatifs
 
 Documentez ici la réalisation des exercices, via des explications et des snapshots. 
